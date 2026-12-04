@@ -18,7 +18,7 @@ const App = () => {
   }
 
   return (
-    <div className='h-screen max-sm:h-auto max-sm:min-h-[100svh] w-full flex items-center justify-center bg-[#0D0E14] text-white inset-shadow-sm inset-shadow-blue-400/50 pr-5 pl-5'>
+    <div className='h-screen max-sm:h-auto max-sm:min-h-svh w-full flex items-center justify-center bg-[#0D0E14] text-white inset-shadow-sm inset-shadow-blue-400/50 pr-5 pl-5'>
 
       <div className='h-full max-sm:h-auto max-sm:min-h-[calc(100svh-2rem)] w-full flex flex-col items-center justify-between p-5 max-sm:p-3 max-sm:gap-10'>
 
@@ -45,7 +45,7 @@ const App = () => {
         </div>
 
         {/* Count Card */}
-        <div className='flex flex-col items-center justify-between p-10 max-sm:p-5 h-80 max-sm:h-72 w-3/5 max-sm:w-full max-sm:max-w-[420px] rounded-4xl inset-shadow-sm inset-shadow-blue-500/50'>
+        <div className='flex flex-col items-center justify-between p-10 max-sm:p-5 h-80 max-sm:h-72 w-3/5 max-sm:w-full max-sm:max-w-105 rounded-4xl inset-shadow-sm inset-shadow-blue-500/50'>
 
           <h1 className='p-5 max-sm:p-3 whitespace-nowrap rounded-4xl shadow-md shadow-blue-400/50 text-blue-300 text-2xl max-sm:text-base font-medium uppercase text-shadow-sm text-shadow-blue-300'>
             current count
@@ -58,7 +58,7 @@ const App = () => {
         </div>
 
         {/* Counter Buttons */}
-        <div className='flex flex-row gap-40 max-sm:gap-4 max-sm:w-full max-sm:max-w-[420px] max-sm:justify-center'>
+        <div className='flex flex-row gap-40 max-sm:gap-4 max-sm:w-full max-sm:max-w-105 max-sm:justify-center'>
 
           <button
             className='text-3xl max-sm:text-xl font-light h-30 max-sm:h-28 w-40 max-sm:w-1/2 flex items-center justify-center flex-col rounded-4xl shadow-md shadow-green-400'
